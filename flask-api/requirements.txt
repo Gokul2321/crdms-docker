@@ -1,0 +1,4 @@
+flask
+pymysql
+flask-restful
+python-dotenv
